@@ -415,7 +415,7 @@
   </div>
 </div>
 
-<aside id="yonoofficial-note" aria-labelledby="yonoofficial-note-title" style="padding:14px 16px 4px;">
+<aside id="yonoofficial-note" aria-labelledby="yonoofficial-note-title" style="padding:14px 16px 4px;scroll-margin-top:70px;">
   <div style="max-width:720px;margin:0 auto;background:#fff;border:1px solid #e5e7eb;border-left:5px solid #0088cc;border-radius:10px;padding:12px 14px;font-size:13px;color:#334155;line-height:1.55;">
     <h2 id="yonoofficial-note-title" style="font-size:14px;font-weight:800;color:#1a1a2e;margin-bottom:4px;">Looking for yonoofficial.com?</h2>
     <p>That is a different website. AllYonoOfficial.com is an independent directory, and it is not yonoofficial.com or yonoofficial1.com. When we checked both addresses on 19 December 2026, each showed the same download page for an app named YonoArcade. Our <a href="/yono-arcade/#domains" style="color:#0088cc;text-decoration:underline;">Yono Arcade listing</a> notes what we found.</p>
@@ -429,59 +429,16 @@
 <section class="coming-soon-section" id="coming-soon-kkk-rummy" aria-labelledby="coming-soon-kkk-rummy-title">
   <div class="coming-soon-card">
     <div class="cs-badges">
-      <span class="cs-tag sched"><i class="fa-solid fa-hourglass-half"></i> Countdown</span>
-      <span class="cs-tag sched">Launches 21 Dec 2026, 8:00 AM IST</span>
+      <span class="cs-tag" style="background:#22c55e;color:#fff"><i class="fa-solid fa-bolt"></i> Just Launched</span>
+      <span class="cs-tag sched">Live: 21 Dec 2026</span>
     </div>
-    <img class="coming-soon-icon" src="app_icon/KKK-Rummy.webp" alt="KKK Rummy app icon" width="64" height="64" decoding="async">
-    <h3 id="coming-soon-kkk-rummy-title">KKK Rummy: launch countdown</h3>
-    <div data-countdown="2026-12-21T08:00:00+05:30" style="display:flex;gap:8px;justify-content:center;margin:2px 0 6px">
-      <div style="background:#f8fafc;border:1px solid #ede9fe;border-radius:10px;padding:6px 9px;min-width:50px;text-align:center">
-        <div data-unit="days" style="font-size:1.15rem;font-weight:800;color:#1a1a2e">00</div>
-        <div style="font-size:.6rem;letter-spacing:.03em;text-transform:uppercase;color:#64748b">Days</div>
-      </div>
-      <div style="background:#f8fafc;border:1px solid #ede9fe;border-radius:10px;padding:6px 9px;min-width:50px;text-align:center">
-        <div data-unit="hours" style="font-size:1.15rem;font-weight:800;color:#1a1a2e">00</div>
-        <div style="font-size:.6rem;letter-spacing:.03em;text-transform:uppercase;color:#64748b">Hrs</div>
-      </div>
-      <div style="background:#f8fafc;border:1px solid #ede9fe;border-radius:10px;padding:6px 9px;min-width:50px;text-align:center">
-        <div data-unit="minutes" style="font-size:1.15rem;font-weight:800;color:#7c3aed">00</div>
-        <div style="font-size:.6rem;letter-spacing:.03em;text-transform:uppercase;color:#64748b">Min</div>
-      </div>
-      <div style="background:#f8fafc;border:1px solid #ede9fe;border-radius:10px;padding:6px 9px;min-width:50px;text-align:center">
-        <div data-unit="seconds" style="font-size:1.15rem;font-weight:800;color:#7c3aed">00</div>
-        <div style="font-size:.6rem;letter-spacing:.03em;text-transform:uppercase;color:#64748b">Sec</div>
-      </div>
-    </div>
-    <p>KKK Rummy is set to launch at 8:00 AM IST on 21 December 2026. That date is the only thing confirmed so far: there is no download link, official website, bonus, promo code or named operator yet, and its game list has not been published. This card will get the link once one is released. 18+ only.</p>
+    <img class="coming-soon-icon" src="app_icon/KKK-Rummy.webp" alt="KKK Rummy app icon" width="64" height="64" loading="lazy" decoding="async">
+    <h3 id="coming-soon-kkk-rummy-title">KKK Rummy: live now</h3>
+    <p>Download KKK Rummy with the button below. It has been out since Monday morning, 21 December 2026 (8:00 AM IST). The download page it opens is branded Saga Slots and its file is named sagaslots; the operator confirmed this is the KKK Rummy link. The name says rummy, but the icon shows slot reels, so we are not filing it as a card app yet. Its operator, games, bonus and withdrawal limits have not been confirmed. The <a href="/kkk-rummy/">KKK Rummy page</a> keeps track of what has. 18+ only.</p>
+    <a href="https://www.sagaslots22.com/?code=LD5VVCWCXMS&amp;t=1797826392" target="_blank" rel="sponsored nofollow noopener noreferrer" class="cs-tg-btn" style="background:#22c55e"><i class="fa-solid fa-circle-down"></i> Download KKK Rummy</a>
+    <a href="/kkk-rummy/" class="cs-details-link">Open the KKK Rummy page</a>
   </div>
 </section>
-<script>
-(function () {
-  var countdowns = document.querySelectorAll("[data-countdown]");
-  if (!countdowns.length) return;
-  var pad2 = function (n) { return n < 10 ? "0" + n : String(n); };
-  var tick = function () {
-    countdowns.forEach(function (el) {
-      var target = new Date(el.getAttribute("data-countdown")).getTime();
-      var diff = Math.max(0, target - Date.now());
-      var days = Math.floor(diff / 86400000);
-      var hours = Math.floor((diff % 86400000) / 3600000);
-      var minutes = Math.floor((diff % 3600000) / 60000);
-      var seconds = Math.floor((diff % 60000) / 1000);
-      var setUnit = function (unit, value) {
-        var node = el.querySelector('[data-unit="' + unit + '"]');
-        if (node) node.textContent = pad2(value);
-      };
-      setUnit("days", days);
-      setUnit("hours", hours);
-      setUnit("minutes", minutes);
-      setUnit("seconds", seconds);
-    });
-  };
-  tick();
-  setInterval(tick, 1000);
-})();
-</script>
 
 <section class="coming-soon-section" id="coming-soon-spin-dost" aria-labelledby="coming-soon-spin-dost-title">
   <div class="coming-soon-card">
