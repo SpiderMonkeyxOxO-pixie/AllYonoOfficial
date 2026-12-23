@@ -45,6 +45,7 @@ Each app has a page at `/{app-slug}/` (e.g. `/rummy77/`) with its current downlo
 
 ## Legal and Safety
 
+- [How to Report a Fake Yono App, Scam Link or Fraud Call in India](https://allyonoofficial.com/blog/how-to-report-fake-yono-app-or-scam-india/): where to report fake apps, scam links and fraud calls in India (1930, cybercrime.gov.in, Chakshu), and what evidence to save.
 - [Is Rummy Legal in India? 2026 Law & Responsible Gaming Guide](https://allyonoofficial.com/blog/all-yono-official-legal-responsible-gaming/): what the Online Gaming Act, 2025 covers, with official sources.
 - [Responsible Gaming](https://allyonoofficial.com/responsible-gaming/): risks, warning signs and free Indian helplines (Tele-MANAS 14416, Cyber Crime 1930).
 
