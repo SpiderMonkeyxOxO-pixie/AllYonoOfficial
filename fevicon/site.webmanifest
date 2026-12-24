@@ -7,13 +7,13 @@
   "theme_color": "#22c55e",
   "icons": [
     {
-      "src": "/favicon/favicon-16x16.png",
-      "sizes": "192x192",
+      "src": "/fevicon/favicon-16x16.png",
+      "sizes": "122x122",
       "type": "image/png"
     },
     {
-      "src": "/favicon/favicon-32x32.png",
-      "sizes": "512x512",
+      "src": "/fevicon/apple-touch-icon.png",
+      "sizes": "180x180",
       "type": "image/png"
     }
   ]
